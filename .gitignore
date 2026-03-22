@@ -1,0 +1,15 @@
+# Monorepo — keep secrets out of git (see baho/ and dashboard/ .gitignore too)
+
+# Env and local config
+.env
+.env.*
+!.env.example
+!.env*.example
+
+# Firebase / GCP service accounts & keys (never commit)
+**/*firebase-adminsdk*.json
+**/serviceAccount*.json
+**/credentials.json
+
+# Keys folder (common local pattern)
+keys/
